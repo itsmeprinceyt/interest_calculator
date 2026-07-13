@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+.ledger-slider {
+    cursor: pointer;
+}
+
+.ledger-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 2px;
+    background: #10b981;
+    border: none;
+    cursor: pointer;
+    margin-top: 0;
+}
+
+.ledger-slider::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border-radius: 2px;
+    background: #10b981;
+    border: none;
+    cursor: pointer;
+}
+
+.ledger-slider::-moz-range-track {
+    height: 3px;
+    background: transparent;
+    cursor: pointer;
+}
