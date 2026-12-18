@@ -1,5 +1,21 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Environment variables
+
+| Variable | Description | Default |
+| --- | --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | Public origin where the calculator is deployed, used for canonical URLs, Open Graph tags, `sitemap.xml` and `robots.txt`. | `https://www.itsmeprince.com` |
+
+Author: [ItsMe Prince](https://www.itsmeprince.com)
+
+## SEO
+
+- Full metadata (title, description, keywords, canonical, Open Graph, Twitter card, robots, manifest, theme color) in `src/app/layout.tsx`
+- Structured data (WebApplication + FAQPage JSON-LD) in `src/app/page.tsx`
+- Generated Open Graph / Twitter image (`src/app/opengraph-image.tsx`)
+- `robots.txt`, `sitemap.xml` and `manifest.webmanifest` generated from `src/app/*.ts`
+- Logo/favicon: `public/logo.svg` and `src/app/icon.svg`
+
 ## Getting Started
 
 First, run the development server:

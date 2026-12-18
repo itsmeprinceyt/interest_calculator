@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Interest Calculator by ItsMe Prince">
+  <rect width="48" height="48" fill="#0a0a0a"/>
+  <rect x="0.5" y="0.5" width="47" height="47" fill="none" stroke="#262626"/>
+  <rect x="9" y="33" width="7" height="8" fill="#047857"/>
+  <rect x="20.5" y="26" width="7" height="15" fill="#059669"/>
+  <rect x="32" y="19" width="7" height="22" fill="#10b981"/>
+  <polyline points="9,25 21,16 28,20 39,9" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="square"/>
+  <polyline points="33.5,9 39,9 39,14.5" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="square"/>
+</svg>

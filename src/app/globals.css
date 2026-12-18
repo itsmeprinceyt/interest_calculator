@@ -1,32 +1,63 @@
 @import "tailwindcss";
 
+/* Range slider: 24px touch target with a thin 3px ledger-style track. */
 .ledger-slider {
-    cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+.ledger-slider::-webkit-slider-runnable-track {
+  height: 24px;
+  background: transparent;
+  border: none;
 }
 
 .ledger-slider::-webkit-slider-thumb {
-    -webkit-appearance: none;
-    appearance: none;
-    width: 14px;
-    height: 14px;
-    border-radius: 2px;
-    background: #10b981;
-    border: none;
-    cursor: pointer;
-    margin-top: 0;
-}
-
-.ledger-slider::-moz-range-thumb {
-    width: 14px;
-    height: 14px;
-    border-radius: 2px;
-    background: #10b981;
-    border: none;
-    cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  margin-top: 4px;
+  border-radius: 2px;
+  background: #10b981;
+  border: none;
+  cursor: pointer;
 }
 
 .ledger-slider::-moz-range-track {
-    height: 3px;
-    background: transparent;
-    cursor: pointer;
+  height: 24px;
+  background: transparent;
+  border: none;
+}
+
+.ledger-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  background: #10b981;
+  border: none;
+  cursor: pointer;
+}
+
+.ledger-slider:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 3px rgb(16 185 129 / 0.35);
+}
+
+.ledger-slider:focus-visible::-moz-range-thumb {
+  box-shadow: 0 0 0 3px rgb(16 185 129 / 0.35);
+}
+
+/* Hide number input spinners across browsers. */
+.ledger-number {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.ledger-number::-webkit-inner-spin-button,
+.ledger-number::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
